@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-06)
+## Unreleased (2026-12-12)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`ee491f8`](https://github.com/stdlib-js/stdlib/commit/ee491f89a64da28a6ca4eab1d9a8bde1503a6ee8) - **refactor:** use `constants/float32/nan` in `math/base/special/tanf` [(#17394)](https://github.com/stdlib-js/stdlib/pull/17394) _(by Kartik)_
 -   [`6333df0`](https://github.com/stdlib-js/stdlib/commit/6333df0e6b22f4480ae3f7f63fa22537029a557b) - **test:** add medium-large range fixtures and test cases [(#15707)](https://github.com/stdlib-js/stdlib/pull/15707) _(by anee3)_
 -   [`39c4de7`](https://github.com/stdlib-js/stdlib/commit/39c4de75a25292c00909cda17a7cb055113e608e) - **bench:** refactor to use string interpolation in `math/base/special` [(#11390)](https://github.com/stdlib-js/stdlib/pull/11390) _(by Karan Anand)_
 
@@ -25,9 +26,10 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Karan Anand
+-   Kartik
 -   anee3
 
 </section>
